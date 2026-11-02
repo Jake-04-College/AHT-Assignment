@@ -92,3 +92,33 @@ NN - Noun Singular
 VBP - Verb Past Tense (First Person)
 
 VBZ - Verb Present Tense (Third Person)
+
+
+## Pseudocode
+
+// Selection of the 4 strings (1 - 4) or take input from user
+// Break string down into tokens using java StringTokenizer
+
+// Store Tokens in an Array? -- Size is len of string * 2 
+
+### For PoS Information
+// While hasMoreTokens
+    // counter = 0
+    // Search for Token in Lexicon
+    // If Found get PoS from its Entry
+    // Store PoS in array at counter + 1 and shift all elements 
+    // counter++
+
+## For Pharse
+// For each index (i)
+    // Check i & i+1 ?
+    // If match a set of rules 
+    // Assign words to group
+
+
+## Stringbuilder
+// String ... = S (All strings will begin with Sentence)
+// For each index in array add [ + index 1 (Pos) {Word} + ] + [ + index 2 (PoS) {Word} + ] ....
+
+// For each [ inserted there needs to be an equal number of ] -- Throw Error
+// If one entry does not have a PoS or Word -- Throw Error 
