@@ -9,7 +9,7 @@ PoS : [('The', 'DT'), ('man', 'NN'), ('dislikes', 'VBZ'), ('the', 'DT'), ('new',
 
 S[NP[DET[The]NN[man]][VP[VBZ[dislikes]][NP[DET[the]][JJ[new]][NN[dog]]]]]
 
-SENTENCE
+#### SENTENCE
     NP 
         DT - The
         NN - man
@@ -20,6 +20,15 @@ SENTENCE
             JJ - new
             NN - dog
 
+#### SENTENCE RULES
+- Sentence -> Noun Pharse + Verb Phrase [Ignore in Switch Case]
+- Noun Phase -> Determiner + Noun Singular
+- Verb Phase - > Verb Present Tense + Noun Phase
+- Noun Phase - > Determiner + positive adjective + Noun Singular
+
+##### Implementation idea
+// For each token 
+// Go though the switch case of rules if not match add 1 token repeat until match found
 
 ### The man likes the new dog
 NLTK Breakdown - Baseline
@@ -29,7 +38,7 @@ PoS : [('The', 'DT'), ('man', 'NN'), ('likes', 'VBZ'), ('the', 'DT'), ('new', 'J
 
 S[NP[DET[The]NN[man]][VP[VBZ[likes]][NP[DET[the]][JJ[new]][NN[dog]]]]]
 
-SENTENCE
+#### SENTENCE
     NP 
         DT - The
         NN - man
@@ -40,6 +49,12 @@ SENTENCE
             JJ - new
             NN - dog
 
+#### SENTENCE RULES
+- Sentence → Noun Phrase + Verb Phrase (ignore in switch case)
+- Noun Phrase → Determiner + Noun Singular
+- Verb Phrase → Verb Present Tense + Noun Phrase
+- Noun Phrase → Determiner + Positive Adjective + Noun Singular
+
 ### The men dislike the new dog
 NLTK Breakdown - Baseline
 
@@ -48,16 +63,22 @@ PoS : [('The', 'DT'), ('men', 'NNS'), ('dislike', 'VBP'), ('the', 'DT'), ('new',
 
 S[NP[DET[The]NNS[men]][VP[VBP[dislike]][NP[DET[the]][JJ[new]][NN[dog]]]]]
 
-SENTENCE
+#### SENTENCE
     NP 
         DT - The
         NNS - men
     VP
-        VBZ - dislike
+        VBP - dislike
         NP
             DT - the
             JJ - new
             NN - dog
+
+##### SENTENCE RULES
+- Sentence → Noun Phrase + Verb Phrase (ignore in switch case)
+- Noun Phrase → Determiner + Noun Plural
+- Verb Phrase → Verb Past Tense + Noun Phrase
+- Noun Phrase → Determiner + Positive Adjective + Noun Singular
 
 ### The men like the new dog
 NLTK Breakdown - Baseline
@@ -67,7 +88,7 @@ PoS : [('The', 'DT'), ('men', 'NNS'), ('like', 'IN'), ('the', 'DT'), ('new', 'JJ
 
 S[NP[DT[The]NNS[men]][VP[IN[like]][NP[DT[the]][JJ[new]][NN[dog]]]]]
 
-SENTENCE
+#### SENTENCE
     NP 
         DT - The
         NNS - men
@@ -77,6 +98,12 @@ SENTENCE
             DT - the
             JJ - new
             NN - dog
+            
+##### SENTENCE RULES
+Sentence → Noun Phrase + Verb Phrase (ignore in switch case)
+Noun Phrase → Determiner + Noun Plural
+Verb Phrase → Preposition + Noun Phrase
+Noun Phrase → Determiner + Positive Adjective + Noun Singular
 
 ## Treebank
 DT - Determiner
@@ -122,3 +149,6 @@ VBZ - Verb Present Tense (Third Person)
 
 // For each [ inserted there needs to be an equal number of ] -- Throw Error
 // If one entry does not have a PoS or Word -- Throw Error 
+
+
+
