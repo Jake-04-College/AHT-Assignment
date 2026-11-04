@@ -1,57 +1,9 @@
-LexiconEntires = [
-    {"Word": "the",
-        "PoS": "dt",
-        "Number": "Singular or Plural"
-    },
+import json
 
-    {"Word": "men",
-        "PoS": "nns",
-        "Number": "Plural"
-    },
+with open('Lexicon.json', 'r', encoding="utf-8") as file:
+    data = json.load(file)
 
-    {"Word": "man",
-        "PoS": "nn",
-        "Number": "Singular"
-    },
+LexiconEntires = data['LexiconEntries']
+print(LexiconEntires[0]['Word'])
 
-    {"Word": "like",
-        "PoS": "in",
-        "Number": "Plural"
-    },
-
-    {"Word": "dislike",
-        "PoS": "vbz",
-        "Number": "Plural"
-    },
-
-    {"Word": "likes",
-        "PoS": "vbz",
-        "Number": "Plural"
-    },
-
-    {"Word": "dislikes",
-        "PoS": "vbz",
-        "Number": "Plural"
-    },
-
-    {"Word": "dislikes",
-        "PoS": "vbz",
-        "Number": "Plural"
-    },
-
-    {"Word": "new",
-        "PoS": "jj",
-        "Number": "Singular or Plural"
-    },
-
-    {"Word": "dog",
-        "PoS": "nn", 
-        "Number": "Singular"
-    }
-]
-
-
-##
-# Argument 1: Dict Index, Argument 2: Key
-# print(LexiconEntires[0]['PoS'])
 
