@@ -3,47 +3,56 @@
     {
       "Word": "the",
       "PoS": "dt",
-      "Number": "Singular or Plural"
+      "Number": "Singular or Plural",
+      "Root": "the"
     },
     {
       "Word": "men",
       "PoS": "nns",
-      "Number": "Plural"
+      "Number": "Singular",
+      "Root": "man"
     },
     {
       "Word": "man",
       "PoS": "nn",
-      "Number": "Singular"
+      "Number": "Plural",
+      "Root": "man"
     },
     {
       "Word": "like",
       "PoS": "in",
-      "Number": "Plural"
+      "Number": "Plural",
+      "Root": "like"
     },
     {
       "Word": "dislike",
       "PoS": "vbz",
-      "Number": "Plural"
+      "Number": "Plural",
+      "Root": "dislikes"
     },
     {
       "Word": "likes",
       "PoS": "vbz",
-      "Number": "Plural"
+      "Number": "Singular",
+      "Root": "like"
     },
     {
       "Word": "dislikes",
       "PoS": "vbz",
-      "Number": "Plural"
+      "Number": "Singular",
+      "Root": "dislikes"
     },
     {
       "Word": "new",
       "PoS": "jj",
-      "Number": "Singular or Plural"
+      "Number": "Singular or Plural",
+      "Root": "new"
     },
     {
       "Word": "dog",
       "PoS": "nn",
-      "Number": "Singular"
+      "Number": "Singular",
+      "Root": "dog"
     }
   ]
 }
