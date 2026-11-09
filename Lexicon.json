@@ -53,6 +53,12 @@
       "PoS": "nn",
       "Number": "Singular",
       "Root": "dog"
+    },
+    {
+      "Word": "dogs",
+      "PoS": "nns",
+      "Number": "Plural",
+      "Root": "dog"
     }
   ]
 }
