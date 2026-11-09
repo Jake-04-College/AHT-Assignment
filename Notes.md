@@ -136,14 +136,14 @@ VBZ - Verb Present Tense (Third Person)
     // Store PoS in array at counter + 1 and shift all elements 
     // counter++
 
-## For Pharse
+### For Pharse
 // For each index (i)
     // Check i & i+1 ?
     // If match a set of rules 
     // Assign words to group
 
 
-## Stringbuilder
+### Stringbuilder
 // String ... = S (All strings will begin with Sentence)
 // For each index in array add [ + index 1 (Pos) {Word} + ] + [ + index 2 (PoS) {Word} + ] ....
 
