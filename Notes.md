@@ -8,6 +8,7 @@ Tokens : ['The', 'man', 'dislikes', 'the', 'new', 'dog']
 PoS : [('The', 'DT'), ('man', 'NN'), ('dislikes', 'VBZ'), ('the', 'DT'), ('new', 'JJ'), ('dog', 'NN')]
 
 S[NP[DET[The]NN[man]][VP[VBZ[dislikes]][NP[DET[the]][JJ[new]][NN[dog]]]]]
+S[NP[DT[the]NN[man]][VP[VBZ[dislikes]][NP[DT[the][JJ[new][NN[dog]]]]]
 
 #### SENTENCE
     NP 
